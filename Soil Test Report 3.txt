@@ -1,0 +1,6 @@
+pH: 13
+Nitrogen (N): Medium
+Phosphorus (P): Medium
+Potassium (K): Medium
+Organic Carbon: 0.9%
+Texture: Silty

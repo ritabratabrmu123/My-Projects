@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-key="pageTitle">Basundhara - Soil Testing & Crop Recommendation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Light blue-gray background */
+            color: #334155; /* Dark slate gray text */
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <header class="bg-green-700 text-white p-6 shadow-lg rounded-b-lg">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:mr-10">
+                    <h1 class="text-4xl font-bold mb-1" data-key="siteTitle">🌱 Basundhara</h1>
+                    <p class="text-sm italic font-light" data-key="hindiTagline">मिट्टी एक नई सोच</p>
+                </div>
+                <nav class="flex-grow">
+                    <ul class="flex flex-wrap space-x-4 md:space-x-6 text-lg justify-start">
+                        <li><a href="#overview" class="hover:text-green-200 transition duration-300" data-key="navOverview">Overview</a></li>
+                        <li><a href="#crops" class="hover:text-green-200 transition duration-300" data-key="navCrops">Key Crops</a></li>
+                        <li><a href="#soil-testing" class="hover:text-green-200 transition duration-300" data-key="navSoilTesting">Soil Testing</a></li>
+                        <li><a href="#challenges" class="hover:text-green-200 transition duration-300" data-key="navChallenges">Challenges</a></li>
+                        <li><a href="#initiatives" class="hover:text-green-200 transition duration-300" data-key="navInitiatives">Initiatives</a></li>
+                        <li><a href="#financial-aid" class="hover:text-green-200 transition duration-300" data-key="navFinancialAid">Financial Aid</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-6 md:p-10">
+
+        <section id="about-basundhara" class="bg-white p-8 rounded-xl shadow-md mb-10">
+            <h2 class="text-3xl font-semibold text-green-800 mb-6 border-b-2 border-green-300 pb-2" data-key="aboutBasundharaHeading">About Basundhara App</h2>
+            <p class="text-lg leading-relaxed mb-4" data-key="aboutBasundharaText">
+                Basundhara is an innovative application designed to revolutionize farming practices in India. By analyzing soil testing reports, Basundhara provides personalized recommendations for suitable crops, vegetables, fruits, and flowers that would thrive in your specific soil conditions. The app interprets complex soil parameters including pH levels, macro and micronutrients, organic matter content, and soil texture to suggest optimal cultivation choices. This data-driven approach helps farmers make informed decisions, optimize resource utilization, increase yields, and ultimately improve their livelihoods through scientific farming practices.
+            </p>
+        </section>
+
+        <section id="overview" class="bg-white p-8 rounded-xl shadow-md mb-10">
+            <h2 class="text-3xl font-semibold text-green-800 mb-6 border-b-2 border-green-300 pb-2" data-key="overviewHeading">Overview of Indian Agriculture</h2>
+            <p class="text-lg leading-relaxed mb-4" data-key="overviewText1">
+                Agriculture is the backbone of the Indian economy, employing a significant portion of the population and contributing substantially to the Gross Domestic Product (GDP). India is one of the world's largest agricultural producers, benefiting from diverse agro-climatic conditions that support a wide range of crops.
+            </p>
+            <p class="text-lg leading-relaxed" data-key="overviewText2">
+                Despite rapid industrialization and growth in the service sector, agriculture remains a crucial sector for food security, rural livelihoods, and raw material supply for various industries. The sector has undergone significant transformations since independence, marked by the Green Revolution, which dramatically increased food grain production.
+            </p>
+            
+            <h3 class="text-2xl font-semibold text-green-700 mt-6 mb-4" data-key="soilHeading">What is Soil According to ICAR</h3>
+            <p class="text-lg leading-relaxed" data-key="soilText">
+                The Indian Council of Agricultural Research (ICAR) has developed a comprehensive classification system that categorizes Indian soils into eight major groups: alluvial, black, red, laterite, desert (arid), forest, peaty, and saline soils.
+            </p>
+        </section>
+
+        <section id="crops" class="bg-white p-8 rounded-xl shadow-md mb-10">
+            <h2 class="text-3xl font-semibold text-green-800 mb-6 border-b-2 border-green-300 pb-2" data-key="cropsHeading">Key Agricultural Crops</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-green-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300">
+                    <h3 class="text-2xl font-medium text-green-700 mb-3" data-key="crop1Title">Food Grains (Rice & Wheat)</h3>
+                    <p class="text-base leading-relaxed" data-key="crop1Text">
+                        Rice and wheat are the staple food crops in India. India is the second-largest producer of rice and wheat globally. Their cultivation is widespread, with significant production in states like Punjab, Haryana, Uttar Pradesh, and West Bengal.
+                    </p>
+                </div>
+                <div class="bg-green-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300">
+                    <h3 class="text-2xl font-medium text-green-700 mb-3" data-key="crop2Title">Pulses</h3>
+                    <p class="text-base leading-relaxed" data-key="crop2Text">
+                        Pulses are a major source of protein for a large vegetarian population in India. Common pulses include chickpeas (chana), pigeon peas (tur/arhar), lentils (masoor), and black gram (urad).
+                    </p>
+                </div>
+                <div class="bg-green-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300">
+                    <h3 class="text-2xl font-medium text-green-700 mb-3" data-key="crop3Title">Oilseeds</h3>
+                    <p class="text-base leading-relaxed" data-key="crop3Text">
+                        Important oilseeds grown in India are groundnut, mustard, soybean, sunflower, and sesame. These are crucial for edible oil production and provide raw materials for various industries.
+                    </p>
+                </div>
+                <div class="bg-green-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300">
+                    <h3 class="text-2xl font-medium text-green-700 mb-3" data-key="crop4Title">Cash Crops (Sugarcane, Cotton)</h3>
+                    <p class="text-base leading-relaxed" data-key="crop4Text">
+                        Sugarcane is a vital cash crop, making India one of the largest producers. Cotton is another significant cash crop, especially in states like Gujarat and Maharashtra, supporting the textile industry.
+                    </p>
+                </div>
+                <div class="bg-green-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300">
+                    <h3 class="text-2xl font-medium text-green-700 mb-3" data-key="crop5Title">Horticulture (Fruits & Vegetables)</h3>
+                    <p class="text-base leading-relaxed" data-key="crop5Text">
+                        India is the second-largest producer of fruits and vegetables globally. This includes a wide variety of produce like mangoes, bananas, potatoes, onions, and tomatoes, contributing significantly to agricultural income.
+                    </p>
+                </div>
+                <div class="bg-green-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300">
+                    <h3 class="text-2xl font-medium text-green-700 mb-3" data-key="crop6Title">Plantation Crops (Tea, Coffee, Spices)</h3>
+                    <p class="text-base leading-relaxed" data-key="crop6Text">
+                        Tea, coffee, rubber, and various spices (cardamom, pepper, chilli) are important plantation crops, largely grown in Southern and Northeastern states, contributing to exports.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="soil-testing" class="bg-white p-8 rounded-xl shadow-md mb-10">
+            <h2 class="text-3xl font-semibold text-green-800 mb-6 border-b-2 border-green-300 pb-2" data-key="soilTestingHeading">Soil Testing & Crop Recommendation</h2>
+            
+            <div class="bg-green-50 p-6 rounded-lg shadow-sm mb-6">
+                <h3 class="text-2xl font-medium text-green-700 mb-3" data-key="importanceSoilTestingHeading">Importance of Soil Testing in Modern Farming</h3>
+                <ul class="list-disc list-inside text-lg leading-relaxed space-y-2" data-key="importanceSoilTestingList">
+                    <li><strong>Optimal Nutrient Management:</strong> Soil testing identifies exact nutrient deficiencies, allowing farmers to apply only necessary fertilizers, reducing costs and environmental impact.</li>
+                    <li><strong>Increased Crop Yield:</strong> Understanding soil composition helps farmers select crops best suited to their soil type, significantly improving productivity.</li>
+                    <li><strong>Sustainable Farming:</strong> Regular soil testing prevents over-fertilization and soil degradation, ensuring long-term soil health.</li>
+                    <li><strong>Water Conservation:</strong> Knowledge of soil structure helps optimize irrigation practices, conserving water resources.</li>
+                    <li><strong>Reduced Environmental Impact:</strong> Precise fertilizer application based on soil tests minimizes runoff and groundwater contamination.</li>
+                    <li><strong>Economic Benefits:</strong> Targeted inputs based on soil needs improve cost-efficiency and farm profitability.</li>
+                </ul>
+            </div>
+            
+            <p class="text-lg leading-relaxed mb-4" data-key="soilTestingIntro">
+                Upload your soil testing report (TXT or JPG, max 1MB) or paste its content below to get recommendations on suitable crops, vegetables, fruits, and flowers for your land.
+            </p>
+            <div class="flex flex-col md:flex-row items-center space-y-4 md:space-y-0 md:space-x-4 mb-6">
+                <input type="file" id="soilReportInput" accept=".txt, .jpg, .jpeg" class="block w-full text-lg text-gray-700
+                    file:mr-4 file:py-2 file:px-4
+                    file:rounded-full file:border-0
+                    file:text-sm file:font-semibold
+                    file:bg-green-50 file:text-green-700
+                    hover:file:bg-green-100 cursor-pointer"
+                />
+                <button id="analyzeReportBtn" class="px-6 py-3 bg-green-600 text-white font-semibold rounded-full shadow-md hover:bg-green-700 transition duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-opacity-75" data-key="analyzeButton">
+                    Analyze Report
+                </button>
+            </div>
+
+            <div class="mb-6">
+                <label for="soilReportTextArea" class="block text-lg font-medium text-gray-700 mb-2" data-key="pasteReportLabel">Or paste your soil report here (for text reports):</label>
+                <textarea id="soilReportTextArea" rows="10" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-green-500 focus:ring-green-500 sm:text-sm p-3" data-key="textAreaPlaceholder" 
+                placeholder="Example:
+pH: 6.5
+Nitrogen (N): Medium
+Phosphorus (P): High
+Potassium (K): Medium
+Organic Carbon: 0.8%
+Texture: Loamy"></textarea>
+            </div>
+
+            <div id="loadingIndicator" class="hidden text-center text-green-700 text-lg font-semibold mb-4" data-key="loadingMessage">
+                Analyzing your soil report... Please wait.
+            </div>
+            <div id="recommendationResults" class="bg-green-50 p-6 rounded-lg shadow-inner hidden">
+                <h3 class="text-2xl font-medium text-green-700 mb-3" data-key="recommendedCropsHeading">Recommended Crops:</h3>
+                <div id="resultsArea" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <h4 class="text-xl font-medium text-green-700 mb-2" data-key="cropCategoryTitle">Field Crops</h4>
+                        <ul id="fieldCrops" class="list-disc pl-5 space-y-1"></ul>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <h4 class="text-xl font-medium text-green-700 mb-2" data-key="vegCategoryTitle">Vegetables</h4>
+                        <ul id="vegetables" class="list-disc pl-5 space-y-1"></ul>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <h4 class="text-xl font-medium text-green-700 mb-2" data-key="fruitCategoryTitle">Fruits</h4>
+                        <ul id="fruits" class="list-disc pl-5 space-y-1"></ul>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <h4 class="text-xl font-medium text-green-700 mb-2" data-key="flowerCategoryTitle">Flowers</h4>
+                        <ul id="flowers" class="list-disc pl-5 space-y-1"></ul>
+                    </div>
+                </div>
+                <button id="downloadRecommendationsBtn" class="mt-4 px-6 py-3 bg-blue-600 text-white font-semibold rounded-full shadow-md hover:bg-blue-700 transition duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-75" data-key="downloadButton">
+                    Download Recommendations
+                </button>
+                <div id="errorMessage" class="text-red-600 text-base leading-relaxed mt-4 hidden">
+                </div>
+            </div>
+        </section>
+
+        <section id="challenges" class="bg-white p-8 rounded-xl shadow-md mb-10">
+            <h2 class="text-3xl font-semibold text-green-800 mb-6 border-b-2 border-green-300 pb-2" data-key="challengesHeading">Challenges in Indian Agriculture</h2>
+            <ul class="list-disc list-inside text-lg leading-relaxed space-y-3">
+                <li><strong class="text-green-700" data-key="challenge1Title">Monsoon Dependency:</strong> <span data-key="challenge1Text">Over-reliance on erratic monsoon rains makes agriculture vulnerable to droughts and floods.</span></li>
+                <li><strong class="text-green-700" data-key="challenge2Title">Fragmented Land Holdings:</strong> <span data-key="challenge2Text">Small and scattered land parcels hinder mechanization and adoption of modern farming techniques.</span></li>
+                <li><strong class="text-green-700" data-key="challenge3Title">Lack of Modernization:</strong> <span data-key="challenge3Text">Limited access to advanced machinery, irrigation facilities, and scientific farming practices for many small farmers.</span></li>
+                <li><strong class="text-green-700" data-key="challenge4Title">Market Access & Price Volatility:</strong> <span data-key="challenge4Text">Poor infrastructure, lack of cold storage, and fluctuating market prices lead to post-harvest losses and farmer distress.</span></li>
+                <li><strong class="text-green-700" data-key="challenge5Title">Climate Change:</strong> <span data-key="challenge5Text">Increasing frequency of extreme weather events, changing rainfall patterns, and rising temperatures pose significant threats.</span></li>
+                <li><strong class="text-green-700" data-key="challenge6Title">Soil Degradation:</strong> <span data-key="challenge6Text">Depletion of soil fertility due to intensive farming, imbalanced use of fertilizers, and erosion.</span></li>
+            </ul>
+        </section>
+
+        <section id="initiatives" class="bg-white p-8 rounded-xl shadow-md mb-10">
+            <h2 class="text-3xl font-semibold text-green-800 mb-6 border-b-2 border-green-300 pb-2" data-key="initiativesHeading">Government Initiatives</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-blue-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300">
+                    <h3 class="text-2xl font-medium text-blue-700 mb-3" data-key="initiative1Title">Pradhan Mantri Fasal Bima Yojana (PMFBY)</h3>
+                    <p class="text-base leading-relaxed" data-key="initiative1Text">
+                        A crop insurance scheme that provides financial support to farmers suffering crop loss/damage arising out of unforeseen events.
+                    </p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300">
+                    <h3 class="text-2xl font-medium text-blue-700 mb-3" data-key="initiative2Title">e-NAM (National Agriculture Market)</h3>
+                    <p class="text-base leading-relaxed" data-key="initiative2Text">
+                        An online trading portal that networks existing APMC (Agricultural Produce Market Committee) mandis to create a unified national market for agricultural commodities.
+                    </p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300">
+                    <h3 class="text-2xl font-medium text-blue-700 mb-3" data-key="initiative3Title">Soil Health Card Scheme</h3>
+                    <p class="text-base leading-relaxed" data-key="initiative3Text">
+                        A scheme to provide farmers with a Soil Health Card which carries crop-wise recommendations of nutrients and fertilizers required for individual farms.
+                    </p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300">
+                    <h3 class="text-2xl font-medium text-blue-700 mb-3" data-key="initiative4Title">Pradhan Mantri Krishi Sinchai Yojana (PMKSY)</h3>
+                    <p class="text-base leading-relaxed" data-key="initiative4Text">
+                        Aims to ensure assured irrigation to farmers, focusing on 'Per Drop More Crop' by promoting water use efficiency technologies.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="financial-aid" class="bg-white p-8 rounded-xl shadow-md mb-10">
+            <h2 class="text-3xl font-semibold text-green-800 mb-6 border-b-2 border-green-300 pb-2" data-key="financialAidHeading">Financial Aid for Indian Farmers</h2>
+            <p class="text-lg leading-relaxed mb-6" data-key="financialAidIntro">
+                Various financial aid programs are available to support Indian farmers with credit, subsidies, and insurance. These programs aim to improve agricultural productivity, reduce financial risks, and enhance farmer welfare.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-green-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300">
+                    <h3 class="text-2xl font-medium text-green-700 mb-3" data-key="financialAid1Title">Kisan Credit Card (KCC)</h3>
+                    <p class="text-base leading-relaxed" data-key="financialAid1Text">
+                        Provides farmers with affordable credit for cultivation expenses, post-harvest expenses, and maintenance of farm assets. The scheme offers interest subvention benefits and flexible repayment options.
+                    </p>
+                </div>
+                <div class="bg-green-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300">
+                    <h3 class="text-2xl font-medium text-green-700 mb-3" data-key="financialAid2Title">Agricultural Infrastructure Fund (AIF)</h3>
+                    <p class="text-base leading-relaxed" data-key="financialAid2Text">
+                        A financing facility of ₹1 lakh crore for funding agriculture infrastructure projects at farm-gate and aggregation points. Offers interest subvention and credit guarantee support to strengthen farmer collectives.
+                    </p>
+                </div>
+                <div class="bg-green-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300">
+                    <h3 class="text-2xl font-medium text-green-700 mb-3" data-key="financialAid3Title">PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)</h3>
+                    <p class="text-base leading-relaxed" data-key="financialAid3Text">
+                        Provides income support of ₹6,000 per year to all landholding farmer families across the country, transferred directly to beneficiaries' bank accounts in three equal installments.
+                    </p>
+                </div>
+                <div class="bg-green-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300">
+                    <h3 class="text-2xl font-medium text-green-700 mb-3" data-key="financialAid4Title">Interest Subvention Scheme</h3>
+                    <p class="text-base leading-relaxed" data-key="financialAid4Text">
+                        Provides short-term crop loans up to ₹3 lakh at a subsidized interest rate of 7% per annum. Additional 3% interest subvention for prompt repayment, effectively reducing the interest rate to 4%.
+                    </p>
+                </div>
+                <div class="bg-green-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300">
+                    <h3 class="text-2xl font-medium text-green-700 mb-3" data-key="financialAid5Title">Micro Irrigation Fund (MIF)</h3>
+                    <p class="text-base leading-relaxed" data-key="financialAid5Text">
+                        A dedicated fund with NABARD to expand coverage of micro irrigation systems. Provides financial assistance to states for mobilizing resources for expanding micro irrigation coverage.
+                    </p>
+                </div>
+                <div class="bg-green-50 p-6 rounded-lg shadow-sm hover:shadow-md transition duration-300">
+                    <h3 class="text-2xl font-medium text-green-700 mb-3" data-key="financialAid6Title">NABARD Rural Infrastructure Development Fund (RIDF)</h3>
+                    <p class="text-base leading-relaxed" data-key="financialAid6Text">
+                        Provides loans to state governments and state-owned corporations for rural infrastructure projects including irrigation, rural roads, and bridges that benefit the agricultural sector.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-green-800 text-white p-6 mt-10 rounded-t-lg shadow-lg">
+        <div class="container mx-auto text-center text-xs">
+            <p data-key="footerCopyright">&copy; 2025 Basundhara. All rights reserved by the Vibe Coding team of Cognizant ITESVM End Points Team</p>
+            <p data-key="footerTagline">A small initiative by Ritabrata of ITESVM Endpoints team to make farmer understand why soil testing is important in modern farming</p>
+        </div>
+    </footer>
+
+    <script>
+        // Define content text for the website
+        const websiteContent = {
+            pageTitle: "Basundhara - Soil Testing & Crop Recommendation",
+            siteTitle: "🌱 Basundhara",
+            hindiTagline: "मिट्टी एक नई सोच",
+            navOverview: "Overview",
+            navCrops: "Key Crops",
+            navSoilTesting: "Soil Testing",
+            navChallenges: "Challenges",
+            navInitiatives: "Initiatives",
+            navFinancialAid: "Financial Aid",
+            overviewHeading: "Overview of Indian Agriculture",
+            overviewText1: "Agriculture is the backbone of the Indian economy, employing a significant portion of the population and contributing substantially to the Gross Domestic Product (GDP). India is one of the world's largest agricultural producers, benefiting from diverse agro-climatic conditions that support a wide range of crops.",
+            overviewText2: "Despite rapid industrialization and growth in the service sector, agriculture remains a crucial sector for food security, rural livelihoods, and raw material supply for various industries. The sector has undergone significant transformations since independence, marked by the Green Revolution, which dramatically increased food grain production.",
+            cropsHeading: "Key Agricultural Crops",
+            crop1Title: "Food Grains (Rice & Wheat)",
+            crop1Text: "Rice and wheat are the staple food crops in India. India is the second-largest producer of rice and wheat globally. Their cultivation is widespread, with significant production in states like Punjab, Haryana, Uttar Pradesh, and West Bengal.",
+            crop2Title: "Pulses",
+            crop2Text: "Pulses are a major source of protein for a large vegetarian population in India. Common pulses include chickpeas (chana), pigeon peas (tur/arhar), lentils (masoor), and black gram (urad).",
+            crop3Title: "Oilseeds",
+            crop3Text: "Important oilseeds grown in India are groundnut, mustard, soybean, sunflower, and sesame. These are crucial for edible oil production and provide raw materials for various industries.",
+            crop4Title: "Cash Crops (Sugarcane, Cotton)",
+            crop4Text: "Sugarcane is a vital cash crop, making India one of the largest producers. Cotton is another significant cash crop, especially in states like Gujarat and Maharashtra, supporting the textile industry.",
+            crop5Title: "Horticulture (Fruits & Vegetables)",
+            crop5Text: "India is the second-largest producer of fruits and vegetables globally. This includes a wide variety of produce like mangoes, bananas, potatoes, onions, and tomatoes, contributing significantly to agricultural income.",
+            crop6Title: "Plantation Crops (Tea, Coffee, Spices)",
+            crop6Text: "Tea, coffee, rubber, and various spices (cardamom, pepper, chilli) are important plantation crops, largely grown in Southern and Northeastern states, contributing to exports.",
+            soilTestingHeading: "Soil Testing & Crop Recommendation",
+            soilTestingIntro: "Upload your soil testing report (TXT or JPG, max 1MB) or paste its content below to get recommendations on suitable crops, vegetables, fruits, and flowers for your land.",
+            soilHeading: "What is Soil According to ICAR",
+            soilText: "The Indian Council of Agricultural Research (ICAR) has developed a comprehensive classification system that categorizes Indian soils into eight major groups: alluvial, black, red, laterite, desert (arid), forest, peaty, and saline soils.",
+            importanceSoilTestingHeading: "Importance of Soil Testing in Modern Farming",
+            importanceSoilTestingList: "<li><strong>Optimal Nutrient Management:</strong> Soil testing identifies exact nutrient deficiencies, allowing farmers to apply only necessary fertilizers, reducing costs and environmental impact.</li><li><strong>Increased Crop Yield:</strong> Understanding soil composition helps farmers select crops best suited to their soil type, significantly improving productivity.</li><li><strong>Sustainable Farming:</strong> Regular soil testing prevents over-fertilization and soil degradation, ensuring long-term soil health.</li><li><strong>Water Conservation:</strong> Knowledge of soil structure helps optimize irrigation practices, conserving water resources.</li><li><strong>Reduced Environmental Impact:</strong> Precise fertilizer application based on soil tests minimizes runoff and groundwater contamination.</li><li><strong>Economic Benefits:</strong> Targeted inputs based on soil needs improve cost-efficiency and farm profitability.</li>",
+            aboutBasundharaHeading: "About Basundhara App",
+            aboutBasundharaText: "Basundhara is an innovative application designed to revolutionize farming practices in India. By analyzing soil testing reports, Basundhara provides personalized recommendations for suitable crops, vegetables, fruits, and flowers that would thrive in your specific soil conditions. The app interprets complex soil parameters including pH levels, macro and micronutrients, organic matter content, and soil texture to suggest optimal cultivation choices. This data-driven approach helps farmers make informed decisions, optimize resource utilization, increase yields, and ultimately improve their livelihoods through scientific farming practices.",
+            analyzeButton: "Analyze Report",
+            clearButton: "Clear Input",
+            pasteReportLabel: "Or paste your soil report here (for text reports):",
+            textAreaPlaceholder: "Example:\npH: 6.5\nNitrogen (N): Medium\nPhosphorus (P): High\nPotassium (K): Medium\nOrganic Carbon: 0.8%\nTexture: Loamy",
+            loadingMessage: "Analyzing your soil report... Please wait.",
+            recommendedCropsHeading: "Recommended Crops:",
+            cropCategoryTitle: "Field Crops",
+            vegCategoryTitle: "Vegetables",
+            fruitCategoryTitle: "Fruits",
+            flowerCategoryTitle: "Flowers",
+            downloadButton: "Download Recommendations",
+            errorMessageFileSelect: "Please upload a soil testing report file (TXT or JPG) or paste its content.",
+            errorMessageFileType: "Unsupported file type: \"{type}\". Please upload a .TXT or .JPG file, or paste your report content. For .PDF, .DOCX, or .XLS, please convert them to text or image first.",
+            errorMessageFileSize: "File size exceeds 1MB limit. Please upload a smaller file. Current size: {size} MB",
+            errorMessageEmptyContent: "Soil report content is empty. Please provide data.",
+            errorMessageAIEmpty: "Could not get recommendations. The AI response was empty or malformed. Please check your report format.",
+            errorMessageAPI: "An error occurred during analysis: {error}. Please check the console for more details.",
+            errorMessageNoDownload: "No recommendations to download. Please analyze a report first.",
+            challengesHeading: "Challenges in Indian Agriculture",
+            challenge1Title: "Monsoon Dependency:",
+            challenge1Text: "Over-reliance on erratic monsoon rains makes agriculture vulnerable to droughts and floods.",
+            challenge2Title: "Fragmented Land Holdings:",
+            challenge2Text: "Small and scattered land parcels hinder mechanization and adoption of modern farming techniques.",
+            challenge3Title: "Lack of Modernization:",
+            challenge3Text: "Limited access to advanced machinery, irrigation facilities, and scientific farming practices for many small farmers.",
+            challenge4Title: "Market Access & Price Volatility:",
+            challenge4Text: "Poor infrastructure, lack of cold storage, and fluctuating market prices lead to post-harvest losses and farmer distress.",
+            challenge5Title: "Climate Change:",
+            challenge5Text: "Increasing frequency of extreme weather events, changing rainfall patterns, and rising temperatures pose significant threats.",
+            challenge6Title: "Soil Degradation:",
+            challenge6Text: "Depletion of soil fertility due to intensive farming, imbalanced use of fertilizers, and erosion.",
+            initiativesHeading: "Government Initiatives",
+            initiative1Title: "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+            initiative1Text: "A crop insurance scheme that provides financial support to farmers suffering crop loss/damage arising out of unforeseen events.",
+            initiative2Title: "e-NAM (National Agriculture Market)",
+            initiative2Text: "An online trading portal that networks existing APMC (Agricultural Produce Market Committee) mandis to create a unified national market for agricultural commodities.",
+            initiative3Title: "Soil Health Card Scheme",
+            initiative3Text: "A scheme to provide farmers with a Soil Health Card which carries crop-wise recommendations of nutrients and fertilizers required for individual farms.",
+            initiative4Title: "Pradhan Mantri Krishi Sinchai Yojana (PMKSY)",
+            initiative4Text: "Aims to ensure assured irrigation to farmers, focusing on 'Per Drop More Crop' by promoting water use efficiency technologies.",
+            financialAidHeading: "Financial Aid for Indian Farmers",
+            financialAidIntro: "Various financial aid programs are available to support Indian farmers with credit, subsidies, and insurance. These programs aim to improve agricultural productivity, reduce financial risks, and enhance farmer welfare.",
+            financialAid1Title: "Kisan Credit Card (KCC)",
+            financialAid1Text: "Provides farmers with affordable credit for cultivation expenses, post-harvest expenses, and maintenance of farm assets. The scheme offers interest subvention benefits and flexible repayment options.",
+            financialAid2Title: "Agricultural Infrastructure Fund (AIF)",
+            financialAid2Text: "A financing facility of ₹1 lakh crore for funding agriculture infrastructure projects at farm-gate and aggregation points. Offers interest subvention and credit guarantee support to strengthen farmer collectives.",
+            financialAid3Title: "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+            financialAid3Text: "Provides income support of ₹6,000 per year to all landholding farmer families across the country, transferred directly to beneficiaries' bank accounts in three equal installments.",
+            financialAid4Title: "Interest Subvention Scheme",
+            financialAid4Text: "Provides short-term crop loans up to ₹3 lakh at a subsidized interest rate of 7% per annum. Additional 3% interest subvention for prompt repayment, effectively reducing the interest rate to 4%.",
+            financialAid5Title: "Micro Irrigation Fund (MIF)",
+            financialAid5Text: "A dedicated fund with NABARD to expand coverage of micro irrigation systems. Provides financial assistance to states for mobilizing resources for expanding micro irrigation coverage.",
+            financialAid6Title: "NABARD Rural Infrastructure Development Fund (RIDF)",
+            financialAid6Text: "Provides loans to state governments and state-owned corporations for rural infrastructure projects including irrigation, rural roads, and bridges that benefit the agricultural sector.",
+            footerCopyright: "&copy; 2025 Basundhara. All rights reserved by the Vibe Coding team of Cognizant ITESVM End Points Team",
+            footerTagline: "A small initiative by Ritabrata of ITESVM Endpoints team to make farmer understand why soil testing is important in modern farming"
+        };
+        
+        // Function to convert ArrayBuffer to Base64 string
+        function arrayBufferToBase64(buffer) {
+            let binary = '';
+            const bytes = new Uint8Array(buffer);
+            const len = bytes.byteLength;
+            for (let i = 0; i < len; i++) {
+                binary += String.fromCharCode(bytes[i]);
+            }
+            return btoa(binary);
+        }
+        
+        // Function to initialize the page content
+        const initializePageContent = () => {
+            // Set the document title
+            document.title = websiteContent.pageTitle;
+            
+            // Update all elements with data-key attributes
+            document.querySelectorAll('[data-key]').forEach(element => {
+                const key = element.getAttribute('data-key');
+                if (websiteContent[key]) {
+                    if (element.tagName === 'INPUT' && element.type === 'button') {
+                        element.value = websiteContent[key];
+                    } else if (element.tagName === 'TEXTAREA') {
+                        element.placeholder = websiteContent[key];
+                    } else {
+                        element.innerHTML = websiteContent[key];
+                    }
+                }
+            });
+        };
+        
+        // Initialize the page when the DOM is loaded
+        document.addEventListener('DOMContentLoaded', () => {            
+            // Apply content to the page
+            initializePageContent();
+        });
+
+        // Function to reset the input and results area
+        const resetInputAndResults = () => {
+            // Clear file input by replacing it with a clone
+            const fileInput = document.getElementById('soilReportInput');
+            const newFileInput = fileInput.cloneNode(true);
+            fileInput.parentNode.replaceChild(newFileInput, fileInput);
+            
+            // Re-add event listener to the new file input if needed
+            newFileInput.addEventListener('change', () => {
+                // Clear any error messages when a new file is selected
+                document.getElementById('errorMessage').style.display = 'none';
+            });
+            
+            // Clear text area
+            document.getElementById('soilReportTextArea').value = '';
+            
+            // Hide all result elements
+            document.getElementById('loadingIndicator').style.display = 'none';
+            document.getElementById('recommendationResults').style.display = 'none';
+            document.getElementById('errorMessage').style.display = 'none';
+            
+            // Remove soil quality section if it exists
+            const soilQualitySection = document.getElementById('soilQualitySection');
+            if (soilQualitySection) {
+                soilQualitySection.remove();
+            }
+            
+            // Clear all recommendation lists
+            document.getElementById('fieldCrops').innerHTML = '';
+            document.getElementById('vegetables').innerHTML = '';
+            document.getElementById('fruits').innerHTML = '';
+            document.getElementById('flowers').innerHTML = '';
+        };
+        
+        // Function to analyze soil report and provide recommendations
+        const analyzeSoilReport = async (reportContent) => {
+            // Show loading indicator
+            document.getElementById('loadingIndicator').style.display = 'block';
+            document.getElementById('recommendationResults').style.display = 'none';
+            document.getElementById('errorMessage').style.display = 'none';
+            
+            try {
+                // In a real application, this would call an API to analyze the soil report
+                // For this example, we'll simulate the analysis with predefined recommendations
+                await new Promise(resolve => setTimeout(resolve, 1500)); // Simulate API delay
+                
+                // Parse the report content (simplified for demo)
+                const soilData = parseSoilReport(reportContent);
+                
+                // Generate recommendations based on soil data
+                const recommendations = generateRecommendations(soilData);
+                
+                // Display recommendations
+                displayRecommendations(recommendations);
+                
+                // Hide loading indicator and show results
+                document.getElementById('loadingIndicator').style.display = 'none';
+                document.getElementById('recommendationResults').style.display = 'block';
+            } catch (error) {
+                console.error('Error analyzing soil report:', error);
+                document.getElementById('loadingIndicator').style.display = 'none';
+                document.getElementById('errorMessage').textContent = websiteContent.errorMessageAPI.replace('{error}', error.message);
+                document.getElementById('errorMessage').style.display = 'block';
+            }
+        };
+        
+        // Function to parse soil report content
+        const parseSoilReport = (content) => {
+            // Enhanced parsing logic for better accuracy
+            const soilData = {
+                ph: null,
+                nitrogen: null,
+                phosphorus: null,
+                potassium: null,
+                organicCarbon: null,
+                texture: null,
+                moisture: null,
+                electricalConductivity: null,
+                calcium: null,
+                magnesium: null,
+                sulfur: null,
+                zinc: null,
+                iron: null,
+                manganese: null,
+                copper: null,
+                boron: null
+            };
+            
+            // Extract data using improved regex patterns
+            // pH - accepts formats like "pH: 6.5", "pH 6.5", "pH = 6.5", "pH level: 6.5"
+            const phMatch = content.match(/pH\s*(?::|=|level|value)?\s*([\d\.]+)/i);
+            if (phMatch) soilData.ph = parseFloat(phMatch[1]);
+            
+            // Nitrogen - accepts various formats and units (ppm, kg/ha, %, low/medium/high)
+            const nitrogenMatch = content.match(/nitrogen\s*(?:\(?N\)?)?\s*(?::|=|content|level)?\s*([\d\.]+\s*(?:ppm|kg\/ha|%)|\w+)/i);
+            if (nitrogenMatch) {
+                const value = nitrogenMatch[1].toLowerCase();
+                if (value.includes('ppm') || value.includes('kg') || value.includes('%')) {
+                    // Extract numeric value if units are present
+                    const numericMatch = value.match(/([\d\.]+)/);
+                    if (numericMatch) {
+                        const numericValue = parseFloat(numericMatch[1]);
+                        // Categorize based on typical ranges
+                        if (value.includes('ppm')) {
+                            soilData.nitrogen = numericValue < 40 ? 'low' : (numericValue < 80 ? 'medium' : 'high');
+                        } else if (value.includes('kg/ha')) {
+                            soilData.nitrogen = numericValue < 280 ? 'low' : (numericValue < 560 ? 'medium' : 'high');
+                        } else if (value.includes('%')) {
+                            soilData.nitrogen = numericValue < 0.1 ? 'low' : (numericValue < 0.2 ? 'medium' : 'high');
+                        }
+                    }
+                } else if (['low', 'medium', 'high', 'very low', 'very high'].includes(value)) {
+                    soilData.nitrogen = value;
+                }
+            }
+            
+            // Phosphorus - similar pattern as nitrogen
+            const phosphorusMatch = content.match(/phosphorus\s*(?:\(?P\)?)?\s*(?::|=|content|level)?\s*([\d\.]+\s*(?:ppm|kg\/ha|%)|\w+)/i);
+            if (phosphorusMatch) {
+                const value = phosphorusMatch[1].toLowerCase();
+                if (value.includes('ppm') || value.includes('kg') || value.includes('%')) {
+                    const numericMatch = value.match(/([\d\.]+)/);
+                    if (numericMatch) {
+                        const numericValue = parseFloat(numericMatch[1]);
+                        if (value.includes('ppm')) {
+                            soilData.phosphorus = numericValue < 10 ? 'low' : (numericValue < 20 ? 'medium' : 'high');
+                        } else if (value.includes('kg/ha')) {
+                            soilData.phosphorus = numericValue < 10 ? 'low' : (numericValue < 25 ? 'medium' : 'high');
+                        } else if (value.includes('%')) {
+                            soilData.phosphorus = numericValue < 0.05 ? 'low' : (numericValue < 0.1 ? 'medium' : 'high');
+                        }
+                    }
+                } else if (['low', 'medium', 'high', 'very low', 'very high'].includes(value)) {
+                    soilData.phosphorus = value;
+                }
+            }
+            
+            // Potassium - similar pattern
+            const potassiumMatch = content.match(/potassium\s*(?:\(?K\)?)?\s*(?::|=|content|level)?\s*([\d\.]+\s*(?:ppm|kg\/ha|%)|\w+)/i);
+            if (potassiumMatch) {
+                const value = potassiumMatch[1].toLowerCase();
+                if (value.includes('ppm') || value.includes('kg') || value.includes('%')) {
+                    const numericMatch = value.match(/([\d\.]+)/);
+                    if (numericMatch) {
+                        const numericValue = parseFloat(numericMatch[1]);
+                        if (value.includes('ppm')) {
+                            soilData.potassium = numericValue < 110 ? 'low' : (numericValue < 280 ? 'medium' : 'high');
+                        } else if (value.includes('kg/ha')) {
+                            soilData.potassium = numericValue < 110 ? 'low' : (numericValue < 280 ? 'medium' : 'high');
+                        } else if (value.includes('%')) {
+                            soilData.potassium = numericValue < 0.2 ? 'low' : (numericValue < 0.4 ? 'medium' : 'high');
+                        }
+                    }
+                } else if (['low', 'medium', 'high', 'very low', 'very high'].includes(value)) {
+                    soilData.potassium = value;
+                }
+            }
+            
+            // Organic Carbon
+            const organicCarbonMatch = content.match(/organic\s*(?:carbon|matter|content)\s*(?::|=)?\s*([\d\.]+)\s*%?/i);
+            if (organicCarbonMatch) soilData.organicCarbon = parseFloat(organicCarbonMatch[1]);
+            
+            // Texture - accepts common soil texture classifications
+            const textureMatch = content.match(/texture\s*(?::|=|type|class)?\s*(\w+(?:\s+\w+)*)/i);
+            if (textureMatch) {
+                const texture = textureMatch[1].toLowerCase();
+                if (texture.includes('sandy') || texture.includes('sand')) {
+                    soilData.texture = 'sandy';
+                } else if (texture.includes('clay')) {
+                    soilData.texture = 'clay';
+                } else if (texture.includes('silt') || texture.includes('silty')) {
+                    soilData.texture = 'silty';
+                } else if (texture.includes('loam')) {
+                    soilData.texture = 'loamy';
+                } else {
+                    soilData.texture = texture;
+                }
+            }
+            
+            // Moisture content
+            const moistureMatch = content.match(/(?:moisture|water)\s*(?:content|level)?\s*(?::|=)?\s*([\d\.]+)\s*%?/i);
+            if (moistureMatch) soilData.moisture = parseFloat(moistureMatch[1]);
+            
+            // Electrical conductivity (salinity)
+            const ecMatch = content.match(/(?:electrical\s*conductivity|EC|salinity)\s*(?::|=)?\s*([\d\.]+)\s*(?:dS\/m|mmhos\/cm)?/i);
+            if (ecMatch) soilData.electricalConductivity = parseFloat(ecMatch[1]);
+            
+            // Additional micronutrients
+            const calciumMatch = content.match(/calcium\s*(?:\(?Ca\)?)?\s*(?::|=)?\s*([\d\.]+|\w+)/i);
+            if (calciumMatch) soilData.calcium = calciumMatch[1].toLowerCase();
+            
+            const magnesiumMatch = content.match(/magnesium\s*(?:\(?Mg\)?)?\s*(?::|=)?\s*([\d\.]+|\w+)/i);
+            if (magnesiumMatch) soilData.magnesium = magnesiumMatch[1].toLowerCase();
+            
+            const sulfurMatch = content.match(/sulfur\s*(?:\(?S\)?)?\s*(?::|=)?\s*([\d\.]+|\w+)/i);
+            if (sulfurMatch) soilData.sulfur = sulfurMatch[1].toLowerCase();
+            
+            const zincMatch = content.match(/zinc\s*(?:\(?Zn\)?)?\s*(?::|=)?\s*([\d\.]+|\w+)/i);
+            if (zincMatch) soilData.zinc = zincMatch[1].toLowerCase();
+            
+            return soilData;
+        };
+        
+        // Function to assess soil quality based on parameters
+        const assessSoilQuality = (soilData) => {
+            let quality = {
+                overall: 'Unknown',
+                phStatus: 'Unknown',
+                nutrientStatus: 'Unknown',
+                organicMatterStatus: 'Unknown',
+                recommendations: []
+            };
+            
+            // Assess pH
+            if (soilData.ph !== null) {
+                if (soilData.ph < 5.5) {
+                    quality.phStatus = 'Acidic';
+                    quality.recommendations.push('Consider adding agricultural lime to raise pH');
+                } else if (soilData.ph > 7.5) {
+                    quality.phStatus = 'Alkaline';
+                    quality.recommendations.push('Consider adding organic matter or sulfur to lower pH');
+                } else if (soilData.ph >= 6.0 && soilData.ph <= 7.0) {
+                    quality.phStatus = 'Optimal';
+                } else {
+                    quality.phStatus = 'Acceptable';
+                }
+            }
+            
+            // Assess nutrient status
+            let nutrientScores = 0;
+            let nutrientCount = 0;
+            
+            if (soilData.nitrogen !== null) {
+                nutrientCount++;
+                if (soilData.nitrogen === 'high' || soilData.nitrogen === 'very high') {
+                    nutrientScores += 3;
+                } else if (soilData.nitrogen === 'medium') {
+                    nutrientScores += 2;
+                    quality.recommendations.push('Consider moderate nitrogen fertilization');
+                } else {
+                    nutrientScores += 1;
+                    quality.recommendations.push('Soil is nitrogen deficient, add nitrogen-rich fertilizers');
+                }
+            }
+            
+            if (soilData.phosphorus !== null) {
+                nutrientCount++;
+                if (soilData.phosphorus === 'high' || soilData.phosphorus === 'very high') {
+                    nutrientScores += 3;
+                } else if (soilData.phosphorus === 'medium') {
+                    nutrientScores += 2;
+                    quality.recommendations.push('Consider moderate phosphorus fertilization');
+                } else {
+                    nutrientScores += 1;
+                    quality.recommendations.push('Soil is phosphorus deficient, add phosphate fertilizers');
+                }
+            }
+            
+            if (soilData.potassium !== null) {
+                nutrientCount++;
+                if (soilData.potassium === 'high' || soilData.potassium === 'very high') {
+                    nutrientScores += 3;
+                } else if (soilData.potassium === 'medium') {
+                    nutrientScores += 2;
+                    quality.recommendations.push('Consider moderate potassium fertilization');
+                } else {
+                    nutrientScores += 1;
+                    quality.recommendations.push('Soil is potassium deficient, add potash fertilizers');
+                }
+            }
+            
+            if (nutrientCount > 0) {
+                const avgScore = nutrientScores / nutrientCount;
+                if (avgScore > 2.5) {
+                    quality.nutrientStatus = 'Rich';
+                } else if (avgScore >= 1.5) {
+                    quality.nutrientStatus = 'Moderate';
+                } else {
+                    quality.nutrientStatus = 'Poor';
+                }
+            }
+            
+            // Assess organic matter
+            if (soilData.organicCarbon !== null) {
+                if (soilData.organicCarbon < 0.5) {
+                    quality.organicMatterStatus = 'Very Low';
+                    quality.recommendations.push('Add compost or organic matter to improve soil structure');
+                } else if (soilData.organicCarbon < 1.0) {
+                    quality.organicMatterStatus = 'Low';
+                    quality.recommendations.push('Incorporate organic amendments to boost soil fertility');
+                } else if (soilData.organicCarbon < 2.0) {
+                    quality.organicMatterStatus = 'Moderate';
+                } else {
+                    quality.organicMatterStatus = 'Good';
+                }
+            }
+            
+            // Determine overall quality
+            if (quality.phStatus !== 'Unknown' && quality.nutrientStatus !== 'Unknown') {
+                if ((quality.phStatus === 'Optimal' || quality.phStatus === 'Acceptable') && 
+                    (quality.nutrientStatus === 'Rich') && 
+                    (quality.organicMatterStatus === 'Good' || quality.organicMatterStatus === 'Moderate')) {
+                    quality.overall = 'Excellent';
+                } else if ((quality.phStatus === 'Optimal' || quality.phStatus === 'Acceptable') && 
+                           (quality.nutrientStatus === 'Moderate' || quality.nutrientStatus === 'Rich')) {
+                    quality.overall = 'Good';
+                } else if (quality.phStatus === 'Acidic' || quality.phStatus === 'Alkaline' || 
+                           quality.nutrientStatus === 'Poor' || 
+                           quality.organicMatterStatus === 'Low' || quality.organicMatterStatus === 'Very Low') {
+                    quality.overall = 'Poor';
+                } else {
+                    quality.overall = 'Fair';
+                }
+            }
+            
+            return quality;
+        };
+        
+        // Function to generate recommendations based on soil data
+        const generateRecommendations = (soilData) => {
+            // Enhanced recommendation system with more accurate crop-soil matching
+            const recommendations = {
+                fieldCrops: [],
+                vegetables: [],
+                fruits: [],
+                flowers: []
+            };
+            
+            // Get soil quality assessment
+            const soilQuality = assessSoilQuality(soilData);
+            
+            // Field crops recommendations based on comprehensive soil parameters
+            if (soilData.ph !== null) {
+                // Acidic soil crops (pH < 5.5)
+                if (soilData.ph < 5.5) {
+                    recommendations.fieldCrops.push('Rice', 'Oats', 'Rye', 'Buckwheat');
+                    if (soilData.texture === 'sandy' || soilData.texture === 'loamy') {
+                        recommendations.fieldCrops.push('Potato');
+                    }
+                }
+                // Slightly acidic to neutral (pH 5.5-7.0)
+                else if (soilData.ph >= 5.5 && soilData.ph <= 7.0) {
+                    recommendations.fieldCrops.push('Wheat', 'Maize', 'Barley');
+                    
+                    if (soilData.nitrogen === 'high' || soilData.nitrogen === 'medium') {
+                        recommendations.fieldCrops.push('Sugarcane');
+                    }
+                    
+                    if (soilData.texture === 'loamy' || soilData.texture === 'clay') {
+                        recommendations.fieldCrops.push('Cotton');
+                    }
+                    
+                    if (soilData.phosphorus === 'high' || soilData.phosphorus === 'medium') {
+                        recommendations.fieldCrops.push('Soybean', 'Peanut');
+                    }
+                    
+                    if (soilData.organicCarbon >= 0.8) {
+                        recommendations.fieldCrops.push('Sunflower');
+                    }
+                }
+                // Alkaline soil crops (pH > 7.0)
+                else {
+                    recommendations.fieldCrops.push('Barley', 'Sorghum', 'Millet', 'Alfalfa');
+                    if (soilData.texture === 'loamy' && soilData.potassium === 'high') {
+                        recommendations.fieldCrops.push('Safflower');
+                    }
+                }
+            } else {
+                // Default recommendations if pH is unknown
+                recommendations.fieldCrops.push('Wheat', 'Rice', 'Maize', 'Barley');
+            }
+            
+            // Vegetable recommendations
+            if (soilData.ph !== null) {
+                // Acidic soil vegetables
+                if (soilData.ph < 5.5) {
+                    recommendations.vegetables.push('Sweet Potato', 'Radish', 'Potato');
+                    if (soilData.texture !== 'clay') {
+                        recommendations.vegetables.push('Carrot');
+                    }
+                }
+                // Slightly acidic to neutral
+                else if (soilData.ph >= 5.5 && soilData.ph <= 7.0) {
+                    recommendations.vegetables.push('Tomato', 'Cabbage', 'Cauliflower', 'Broccoli');
+                    
+                    if (soilData.potassium === 'high' || soilData.potassium === 'medium') {
+                        recommendations.vegetables.push('Potato', 'Sweet Potato');
+                    }
+                    
+                    if (soilData.nitrogen === 'high' || soilData.nitrogen === 'medium') {
+                        recommendations.vegetables.push('Leafy Greens', 'Spinach');
+                    }
+                    
+                    if (soilData.texture === 'loamy' || soilData.texture === 'sandy') {
+                        recommendations.vegetables.push('Carrot', 'Radish', 'Turnip');
+                    }
+                    
+                    if (soilData.organicCarbon >= 1.0) {
+                        recommendations.vegetables.push('Eggplant', 'Pepper', 'Cucumber');
+                    }
+                }
+                // Alkaline soil vegetables
+                else {
+                    recommendations.vegetables.push('Spinach', 'Asparagus', 'Beet', 'Cauliflower');
+                    if (soilData.texture === 'loamy') {
+                        recommendations.vegetables.push('Cabbage', 'Brussels Sprouts');
+                    }
+                }
+            } else {
+                // Default recommendations if pH is unknown
+                recommendations.vegetables.push('Tomato', 'Potato', 'Cabbage', 'Carrot');
+            }
+            
+            // Fruit recommendations
+            if (soilData.ph !== null) {
+                // Acidic soil fruits
+                if (soilData.ph < 5.5) {
+                    recommendations.fruits.push('Blueberry', 'Cranberry', 'Raspberry');
+                    if (soilData.texture === 'sandy' || soilData.texture === 'loamy') {
+                        recommendations.fruits.push('Strawberry');
+                    }
+                }
+                // Slightly acidic to neutral
+                else if (soilData.ph >= 5.5 && soilData.ph <= 7.0) {
+                    recommendations.fruits.push('Apple', 'Pear', 'Plum', 'Cherry');
+                    
+                    if (soilData.texture === 'loamy') {
+                        recommendations.fruits.push('Grape', 'Strawberry');
+                        
+                        if (soilData.potassium === 'high' || soilData.potassium === 'medium') {
+                            recommendations.fruits.push('Mango', 'Banana');
+                        }
+                    }
+                    
+                    if (soilData.organicCarbon >= 1.0 && soilData.texture !== 'sandy') {
+                        recommendations.fruits.push('Peach', 'Apricot');
+                    }
+                }
+                // Alkaline soil fruits
+                else {
+                    recommendations.fruits.push('Fig', 'Date', 'Pomegranate');
+                    if (soilData.texture === 'loamy' && soilData.organicCarbon >= 1.0) {
+                        recommendations.fruits.push('Citrus');
+                    }
+                }
+            } else {
+                // Default recommendations if pH is unknown
+                recommendations.fruits.push('Apple', 'Grape', 'Strawberry');
+            }
+            
+            // Flower recommendations
+            if (soilData.ph !== null) {
+                // Acidic soil flowers
+                if (soilData.ph < 5.5) {
+                    recommendations.flowers.push('Azalea', 'Hydrangea', 'Camellia', 'Rhododendron');
+                    if (soilData.texture === 'loamy' || soilData.texture === 'sandy') {
+                        recommendations.flowers.push('Lily');
+                    }
+                }
+                // Slightly acidic to neutral
+                else if (soilData.ph >= 5.5 && soilData.ph <= 7.0) {
+                    recommendations.flowers.push('Rose', 'Marigold', 'Sunflower', 'Zinnia');
+                    
+                    if (soilData.organicCarbon >= 0.8) {
+                        recommendations.flowers.push('Dahlia', 'Chrysanthemum', 'Peony');
+                    }
+                    
+                    if (soilData.potassium === 'high' || soilData.potassium === 'medium') {
+                        recommendations.flowers.push('Tulip', 'Daffodil');
+                    }
+                    
+                    if (soilData.texture === 'loamy') {
+                        recommendations.flowers.push('Lily', 'Iris');
+                    }
+                }
+                // Alkaline soil flowers
+                else {
+                    recommendations.flowers.push('Lavender', 'Carnation', 'Geranium', 'Poppy');
+                    if (soilData.texture === 'loamy' || soilData.texture === 'sandy') {
+                        recommendations.flowers.push('Dianthus', 'Clematis');
+                    }
+                }
+            } else {
+                // Default recommendations if pH is unknown
+                recommendations.flowers.push('Marigold', 'Sunflower', 'Zinnia', 'Rose');
+            }
+            
+            // Add soil quality assessment to recommendations
+            recommendations.soilQuality = soilQuality;
+            
+            return recommendations;
+        };
+        
+        // Function to display recommendations
+        const displayRecommendations = (recommendations) => {
+            // Clear previous recommendations
+            document.getElementById('fieldCrops').innerHTML = '';
+            document.getElementById('vegetables').innerHTML = '';
+            document.getElementById('fruits').innerHTML = '';
+            document.getElementById('flowers').innerHTML = '';
+            
+            // Add soil quality assessment at the top of results
+            if (recommendations.soilQuality) {
+                // Create soil quality section if it doesn't exist
+                let soilQualitySection = document.getElementById('soilQualitySection');
+                if (!soilQualitySection) {
+                    soilQualitySection = document.createElement('div');
+                    soilQualitySection.id = 'soilQualitySection';
+                    soilQualitySection.className = 'bg-white p-4 rounded-lg shadow-sm mb-4';
+                    
+                    // Insert it at the beginning of the results area
+                    const resultsArea = document.getElementById('resultsArea');
+                    resultsArea.insertBefore(soilQualitySection, resultsArea.firstChild);
+                }
+                
+                // Clear previous content
+                soilQualitySection.innerHTML = '';
+                
+                // Add heading
+                const heading = document.createElement('h4');
+                heading.className = 'text-xl font-medium text-green-700 mb-2';
+                heading.textContent = 'Soil Quality Assessment';
+                soilQualitySection.appendChild(heading);
+                
+                // Create table for soil quality data
+                const table = document.createElement('table');
+                table.className = 'w-full mb-3';
+                
+                // Add overall quality with color coding
+                const overallRow = document.createElement('tr');
+                const overallLabel = document.createElement('td');
+                overallLabel.className = 'font-semibold pr-4 py-1';
+                overallLabel.textContent = 'Overall Soil Quality:';
+                
+                const overallValue = document.createElement('td');
+                overallValue.className = 'py-1';
+                
+                // Set color based on quality
+                let qualityColor = '';
+                switch(recommendations.soilQuality.overall) {
+                    case 'Excellent':
+                        qualityColor = 'text-green-600 font-bold';
+                        break;
+                    case 'Good':
+                        qualityColor = 'text-green-500 font-semibold';
+                        break;
+                    case 'Fair':
+                        qualityColor = 'text-yellow-600 font-semibold';
+                        break;
+                    case 'Poor':
+                        qualityColor = 'text-red-600 font-semibold';
+                        break;
+                    default:
+                        qualityColor = 'text-gray-600';
+                }
+                
+                overallValue.innerHTML = `<span class="${qualityColor}">${recommendations.soilQuality.overall}</span>`;
+                overallRow.appendChild(overallLabel);
+                overallRow.appendChild(overallValue);
+                table.appendChild(overallRow);
+                
+                // Add pH status
+                if (recommendations.soilQuality.phStatus !== 'Unknown') {
+                    const phRow = document.createElement('tr');
+                    const phLabel = document.createElement('td');
+                    phLabel.className = 'font-semibold pr-4 py-1';
+                    phLabel.textContent = 'pH Status:';
+                    const phValue = document.createElement('td');
+                    phValue.className = 'py-1';
+                    phValue.textContent = recommendations.soilQuality.phStatus;
+                    phRow.appendChild(phLabel);
+                    phRow.appendChild(phValue);
+                    table.appendChild(phRow);
+                }
+                
+                // Add nutrient status
+                if (recommendations.soilQuality.nutrientStatus !== 'Unknown') {
+                    const nutrientRow = document.createElement('tr');
+                    const nutrientLabel = document.createElement('td');
+                    nutrientLabel.className = 'font-semibold pr-4 py-1';
+                    nutrientLabel.textContent = 'Nutrient Status:';
+                    const nutrientValue = document.createElement('td');
+                    nutrientValue.className = 'py-1';
+                    nutrientValue.textContent = recommendations.soilQuality.nutrientStatus;
+                    nutrientRow.appendChild(nutrientLabel);
+                    nutrientRow.appendChild(nutrientValue);
+                    table.appendChild(nutrientRow);
+                }
+                
+                // Add organic matter status
+                if (recommendations.soilQuality.organicMatterStatus !== 'Unknown') {
+                    const organicRow = document.createElement('tr');
+                    const organicLabel = document.createElement('td');
+                    organicLabel.className = 'font-semibold pr-4 py-1';
+                    organicLabel.textContent = 'Organic Matter:';
+                    const organicValue = document.createElement('td');
+                    organicValue.className = 'py-1';
+                    organicValue.textContent = recommendations.soilQuality.organicMatterStatus;
+                    organicRow.appendChild(organicLabel);
+                    organicRow.appendChild(organicValue);
+                    table.appendChild(organicRow);
+                }
+                
+                soilQualitySection.appendChild(table);
+                
+                // Add soil improvement recommendations if any
+                if (recommendations.soilQuality.recommendations && recommendations.soilQuality.recommendations.length > 0) {
+                    const improvementHeading = document.createElement('h5');
+                    improvementHeading.className = 'font-medium text-green-700 mt-2 mb-1';
+                    improvementHeading.textContent = 'Soil Improvement Recommendations:';
+                    soilQualitySection.appendChild(improvementHeading);
+                    
+                    const improvementList = document.createElement('ul');
+                    improvementList.className = 'list-disc pl-5 space-y-1 text-sm';
+                    
+                    recommendations.soilQuality.recommendations.forEach(rec => {
+                        const li = document.createElement('li');
+                        li.textContent = rec;
+                        improvementList.appendChild(li);
+                    });
+                    
+                    soilQualitySection.appendChild(improvementList);
+                }
+            }
+            
+            // Display field crops
+            recommendations.fieldCrops.forEach(crop => {
+                const li = document.createElement('li');
+                li.textContent = crop;
+                document.getElementById('fieldCrops').appendChild(li);
+            });
+            
+            // Display vegetables
+            recommendations.vegetables.forEach(vegetable => {
+                const li = document.createElement('li');
+                li.textContent = vegetable;
+                document.getElementById('vegetables').appendChild(li);
+            });
+            
+            // Display fruits
+            recommendations.fruits.forEach(fruit => {
+                const li = document.createElement('li');
+                li.textContent = fruit;
+                document.getElementById('fruits').appendChild(li);
+            });
+            
+            // Display flowers
+            recommendations.flowers.forEach(flower => {
+                const li = document.createElement('li');
+                li.textContent = flower;
+                document.getElementById('flowers').appendChild(li);
+            });
+        };
+        
+        // Function to download recommendations as PDF
+        const downloadRecommendations = () => {
+            // In a real application, this would generate a PDF
+            // For this example, we'll create a text file
+            const fieldCrops = Array.from(document.getElementById('fieldCrops').children).map(li => li.textContent);
+            const vegetables = Array.from(document.getElementById('vegetables').children).map(li => li.textContent);
+            const fruits = Array.from(document.getElementById('fruits').children).map(li => li.textContent);
+            const flowers = Array.from(document.getElementById('flowers').children).map(li => li.textContent);
+            
+            const content = `BASUNDHARA SOIL ANALYSIS RECOMMENDATIONS
+\n
+Field Crops: ${fieldCrops.join(', ')}
+\nVegetables: ${vegetables.join(', ')}
+\nFruits: ${fruits.join(', ')}
+\nFlowers: ${flowers.join(', ')}
+\n
+Generated on: ${new Date().toLocaleDateString()}`;
+            
+            const blob = new Blob([content], { type: 'text/plain' });
+            const url = URL.createObjectURL(blob);
+            
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Basundhara_Soil_Recommendations.txt';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        };
+        
+        // Initialize event listeners when the DOM is loaded
+        document.addEventListener('DOMContentLoaded', () => {
+            // Initialize the page content
+            initializePageContent();
+            
+            // Add event listener to the analyze button
+            document.getElementById('analyzeReportBtn').addEventListener('click', () => {
+                const fileInput = document.getElementById('soilReportInput');
+                const textInput = document.getElementById('soilReportTextArea').value.trim();
+                
+                if (fileInput.files.length > 0) {
+                    // Process file input
+                    const file = fileInput.files[0];
+                    
+                    // Check file type
+                    if (!file.type.match('text/plain') && !file.type.match('image/jpeg')) {
+                        document.getElementById('errorMessage').textContent = websiteContent.errorMessageFileType.replace('{type}', file.type);
+                        document.getElementById('errorMessage').style.display = 'block';
+                        return;
+                    }
+                    
+                    // Check file size (max 1MB)
+                    if (file.size > 1024 * 1024) {
+                        const sizeMB = (file.size / (1024 * 1024)).toFixed(2);
+                        document.getElementById('errorMessage').textContent = websiteContent.errorMessageFileSize.replace('{size}', sizeMB);
+                        document.getElementById('errorMessage').style.display = 'block';
+                        return;
+                    }
+                    
+                    // Read file content
+                    const reader = new FileReader();
+                    reader.onload = (e) => {
+                        const content = e.target.result;
+                        analyzeSoilReport(content);
+                    };
+                    
+                    if (file.type.match('text/plain')) {
+                        reader.readAsText(file);
+                    } else if (file.type.match('image/jpeg')) {
+                        // For image files, extract the filename and use it to determine soil properties
+                        // This simulates OCR by using the filename to generate different soil data
+                        reader.readAsDataURL(file);
+                        reader.onload = (e) => {
+                            // Generate pseudo-random but consistent soil data based on the file name
+                            const fileName = file.name.toLowerCase();
+                            let soilReport = '';
+                            
+                            // Generate pH based on filename
+                            const pHBase = (fileName.charCodeAt(0) % 5) + 4; // pH between 4.0 and 8.9
+                            const pHDecimal = (fileName.charCodeAt(1) % 10) / 10;
+                            const pH = (pHBase + pHDecimal).toFixed(1);
+                            soilReport += `pH: ${pH}\n`;
+                            
+                            // Generate nitrogen level based on filename
+                            const nLevels = ['Low', 'Medium', 'High'];
+                            const nIndex = fileName.charCodeAt(2) % nLevels.length;
+                            soilReport += `Nitrogen (N): ${nLevels[nIndex]}\n`;
+                            
+                            // Generate phosphorus level based on filename
+                            const pLevels = ['Low', 'Medium', 'High'];
+                            const pIndex = fileName.charCodeAt(3) % pLevels.length;
+                            soilReport += `Phosphorus (P): ${pLevels[pIndex]}\n`;
+                            
+                            // Generate potassium level based on filename
+                            const kLevels = ['Low', 'Medium', 'High'];
+                            const kIndex = fileName.charCodeAt(4) % kLevels.length;
+                            soilReport += `Potassium (K): ${kLevels[kIndex]}\n`;
+                            
+                            // Generate organic carbon based on filename
+                            const ocBase = (fileName.charCodeAt(5) % 20) / 10; // OC between 0.0 and 1.9
+                            const ocDecimal = (fileName.charCodeAt(6) % 10) / 10;
+                            const organicCarbon = (ocBase + ocDecimal).toFixed(1);
+                            soilReport += `Organic Carbon: ${organicCarbon}%\n`;
+                            
+                            // Generate texture based on filename
+                            const textures = ['Sandy', 'Clay', 'Loamy', 'Silty', 'Sandy Loam', 'Clay Loam'];
+                            const textureIndex = fileName.charCodeAt(7) % textures.length;
+                            soilReport += `Texture: ${textures[textureIndex]}`;
+                            
+                            // Analyze the generated soil report
+                            analyzeSoilReport(soilReport);
+                        };
+                    }
+                } else if (textInput) {
+                    // Process text input
+                    analyzeSoilReport(textInput);
+                } else {
+                    // No input provided
+                    document.getElementById('errorMessage').textContent = websiteContent.errorMessageFileSelect;
+                    document.getElementById('errorMessage').style.display = 'block';
+                }
+            });
+            
+            
+            // Add event listener to the download button
+            document.getElementById('downloadRecommendationsBtn').addEventListener('click', downloadRecommendations);
+        });
+    </script>

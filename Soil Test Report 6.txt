@@ -1,0 +1,6 @@
+pH: 6
+Nitrogen (N): High
+Phosphorus (P): Low
+Potassium (K): Medium
+Organic Carbon: 10.00%
+Texture: Sandy

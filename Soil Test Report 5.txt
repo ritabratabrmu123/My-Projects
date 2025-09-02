@@ -1,0 +1,6 @@
+pH: 5
+Nitrogen (N): Medium
+Phosphorus (P): High
+Potassium (K): Low
+Organic Carbon: 0.8%
+Texture: Clayey

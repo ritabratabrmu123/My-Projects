@@ -1,0 +1,6 @@
+pH: 19
+Nitrogen (N): Medium
+Phosphorus (P): High
+Potassium (K): Medium
+Organic Carbon: 1.0%
+Texture: Loamy

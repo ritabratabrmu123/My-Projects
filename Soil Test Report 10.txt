@@ -1,0 +1,6 @@
+pH: 6.5
+Nitrogen (N): Low
+Phosphorus (P): High
+Potassium (K): Low
+Organic Carbon: 1.0%
+Texture: Silty

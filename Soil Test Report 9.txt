@@ -1,0 +1,6 @@
+pH: 4
+Nitrogen (N): Low
+Phosphorus (P): Low
+Potassium (K): High
+Organic Carbon: 1.0%
+Texture: Red
